@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumora</title>
+</head>
+
+<!-- ARQUIVOS CSS -->
+
+<link rel="stylesheet" href="src/CSS/input.css">
+<link href="src/CSS/output.css" rel="stylesheet">
+<link rel="stylesheet" href="src/CSS/style.css">
+<link rel="stylesheet" href="src/CSS/scroll.css">
+<link rel="shortcut icon" href="src/images/icon/logo-lumora.png" type="image/x-icon">
+
+
+<!-- INSTALAÇÃO DO TAILWIND -->
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- INSTALAÇÃO DAS ANIMAÇÕES -->
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- FONTES -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inder&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Teko:wght@300..700&display=swap"
+    rel="stylesheet">
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <nav data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="500"
+                data-aos-offset="0"
+        class="h-17.5 relative w-full px-6 md:px-16 lg:px-24 xl:px-32 flex items-center justify-between z-20 bg-white text-gray-700 shadow-[0px_4px_25px_0px_#0000000D] transition-all">
+
+        <a href="https://prebuiltui.com" class="flex items-center text-[#B78D65]">
+            <img class="" src="src/images/icon/logo-lumora.png" alt="">
+            <h2 class="teko text-4xl font-bold">Lumora</h2>
+        </a>
+
+        <ul class="poppins md:flex hidden items-center gap-10">
+            <li><a class="hover:text-[#B78D65] transition duration-500" href="#inicio">Início</a></li>
+            <li><a class="hover:text-[#B78D65] transition duration-500" href="#sobre">Sobre</a></li>
+            <li><a class="hover:text-[#B78D65] transition duration-500" href="#portfolio">Portfólio</a></li>
+            <li><a class="hover:text-[#B78D65] transition duration-500" href="#servicos">Serviços</a></li>
+            <li><a class="hover:text-[#B78D65] transition duration-500" href="#equipe">Equipe</a></li>
+            <li><a class="hover:text-[#B78D65] transition duration-500" href="#contato">Contato</a></li>
+        </ul>
+
+        <button aria-label="menu-btn" type="button" class="menu-btn inline-block md:hidden active:scale-90 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="#000">
+                <path
+                    d="M 3 7 A 1.0001 1.0001 0 1 0 3 9 L 27 9 A 1.0001 1.0001 0 1 0 27 7 L 3 7 z M 3 14 A 1.0001 1.0001 0 1 0 3 16 L 27 16 A 1.0001 1.0001 0 1 0 27 14 L 3 14 z M 3 21 A 1.0001 1.0001 0 1 0 3 23 L 27 23 A 1.0001 1.0001 0 1 0 27 21 L 3 21 z">
+                </path>
+            </svg>
+        </button>
+
+        <div class="mobile-menu absolute top-17.5 left-0 w-full bg-white p-6 hidden md:hidden">
+            <ul class="poppins flex flex-col space-y-4 text-lg">
+                <li><a href="#inicio" class="text-sm">Início</a></li>
+                <li><a href="#sobre" class="text-sm">Sobre</a></li>
+                <li><a href="#portfolio" class="text-sm">Portfólio</a></li>
+                <li><a href="#servicos" class="text-sm">Serviços</a></li>
+                <li><a href="#equipe" class="text-sm">Equipe</a></li>
+                <li><a href="#contato" class="text-sm">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section id="inicio" class="mx-auto py-12 max-w-screen-2xl px-4 md:px-8">
+        <div class="mb-8 flex flex-wrap justify-between md:mb-16">
+            <div data-aos="fade-up" data-aos-duration="2000" class="mb-6 flex w-full flex-col justify-center sm:mb-12 lg:mb-0 lg:w-1/3 lg:pb-24 lg:pt-48">
+                <h1 class="teko mb-4 text-5xl font-bold text-[#252525] sm:text-5xl md:mb-8 md:text-6xl">Aqui a
+                    Arquitetura encontra propósito.
+                </h1>
+
+                <p class="poppins max-w-md text-[#777777] xl:text-lg">Cada projeto nasce da harmonia entre design,
+                    experiência e inspiração.</p>
+                <!-- <button class="poppins bg-[#B78D65] text-white rounded p-3 mt-4 transition duration-500 hover:bg-[#CDA57E]">Ver Portfólio</button> -->
+            </div>
+
+            <div class="mb-12 flex w-full md:mb-16 lg:w-2/3">
+                <div data-aos="fade-right" data-aos-duration="2000"
+                    class="relative left-12 top-12 z-10 -ml-12 overflow-hidden rounded-lg bg-gray-100 shadow-lg md:left-16 md:top-16 lg:ml-0">
+                    <img src="src/images/hero-images/hero-image-1.jpg" loading="lazy" alt="Photo by Kaung Htet"
+                        class="h-full w-full object-cover object-center" />
+                </div>
+
+                <div data-aos="fade-left" data-aos-duration="2000" 
+                    class="overflow-hidden rounded-lg bg-gray-100 shadow-lg">
+                    <img src="src/images/hero-images/hero-image-2.jpg" loading="lazy" alt="Photo by Manny Moreno"
+                        class="h-full w-full object-cover object-center" />
+                </div>
+            </div>
+        </div>
+
+        <div class="flex flex-col items-center justify-between gap-8 md:flex-row">
+            <div class="poppins mx-6 grid grid-cols-2 gap-4 md:-mx-8 md:flex md:divide-x">
+                <div data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="1000"
+                data-aos-offset="0" class="px-6 md:px-8">
+                    <span class="block text-center text-lg font-bold text-[#B78D65] md:text-left md:text-xl">6</span>
+                    <span
+                        class="block text-center text-sm font-semibold text-gray-800 md:text-left md:text-base">Membros</span>
+                </div>
+
+                <div data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="1200"
+                data-aos-offset="0" class="px-6 md:px-8">
+                    <span class="block text-center text-lg font-bold text-[#B78D65] md:text-left md:text-xl">500+</span>
+                    <span
+                        class="block text-center text-sm font-semibold text-gray-800 md:text-left md:text-base">Projetos</span>
+                </div>
+
+                <div data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="1500"
+                data-aos-offset="0" class="px-6 md:px-8">
+                    <span class="block text-center text-lg font-bold text-[#B78D65] md:text-left md:text-xl">250+</span>
+                    <span
+                        class="block text-center text-sm font-semibold text-gray-800 md:text-left md:text-base">Clientes</span>
+                </div>
+
+                <div data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="2000"
+                data-aos-offset="0" class="px-6 md:px-8">
+                    <span class="block text-center text-lg font-bold text-[#B78D65] md:text-left md:text-xl">50+</span>
+                    <span
+                        class="block text-center text-sm font-semibold text-gray-800 md:text-left md:text-base">Cafezinhos</span>
+                </div>
+            </div>
+
+            <!-- social - start -->
+            <div data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="2500"
+                data-aos-offset="0" class="flex items-center justify-center gap-4 lg:justify-start">
+                <span class="teko text-sm font-semibold uppercase tracking-widest text-[#252525] sm:text-base">Redes
+                    sociais</span>
+                <span class="h-px w-12 bg-black"></span>
+
+                <div class="flex gap-4">
+                    <a href="#" target="_blank"
+                        class="text-[#252525] transition duration-300 hover:text-[#B78D65] active:text-[#252525]">
+                        <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </a>
+
+                    <a href="#" target="_blank"
+                        class="text-[#252525] transition duration-300 hover:text-[#B78D65] active:text-[#252525]">
+                        <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                        </svg>
+                    </a>
+
+                    <a href="#" target="_blank"
+                        class="text-[#252525] transition duration-300 hover:text-[#B78D65] active:text-[#252525]">
+                        <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M19.4168 2.4594C17.7648 0.873472 15.4785 0 12.9793 0C9.1616 0 6.81353 1.56493 5.51603 2.87767C3.91693 4.49547 3 6.64362 3 8.77138C3 11.4429 4.11746 13.4934 5.98876 14.2563C6.11439 14.3078 6.24081 14.3337 6.36475 14.3337C6.75953 14.3337 7.07233 14.0754 7.1807 13.661C7.24389 13.4233 7.39024 12.8369 7.45389 12.5823C7.59011 12.0795 7.48005 11.8377 7.18295 11.4876C6.64173 10.8472 6.38969 10.0899 6.38969 9.10438C6.38969 6.17698 8.56948 3.06578 12.6095 3.06578C15.8151 3.06578 17.8064 4.88772 17.8064 7.82052C17.8064 9.67124 17.4077 11.3852 16.6837 12.6468C16.1805 13.5235 15.2957 14.5685 13.9375 14.5685C13.3501 14.5685 12.8225 14.3272 12.4896 13.9066C12.1751 13.5089 12.0714 12.9953 12.1979 12.4599C12.3408 11.855 12.5357 11.2241 12.7243 10.6141C13.0682 9.5001 13.3933 8.44789 13.3933 7.60841C13.3933 6.17252 12.5106 5.20769 11.1969 5.20769C9.52737 5.20769 8.21941 6.90336 8.21941 9.06805C8.21941 10.1297 8.50155 10.9237 8.62929 11.2286C8.41896 12.1197 7.16899 17.4176 6.93189 18.4166C6.79478 18.9997 5.96893 23.6059 7.33586 23.9731C8.87168 24.3858 10.2445 19.8997 10.3842 19.3928C10.4975 18.9806 10.8937 17.4216 11.1365 16.4634C11.878 17.1775 13.0717 17.6603 14.2333 17.6603C16.4231 17.6603 18.3924 16.6749 19.7786 14.8858C21.1229 13.1505 21.8633 10.7318 21.8633 8.0757C21.8632 5.99923 20.9714 3.95209 19.4168 2.4594Z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <!-- social - end -->
+        </div>
+    </section>
+
+    <!-- ALGUNS SERVICOS -->
+
+    <div class="px-4 py-16 mt-16 mx-auto sm:max-w-xl md:max-w-full lg:max-w-7xl md:px-24 lg:px-8 lg:py-20">
+        <div class="grid gap-8 row-gap-8 lg:grid-cols-3">
+            <div data-aos="fade-up" data-aos-duration="1000" class="bg-[#F8F8F8] p-6 sm:text-center">
+                <div
+                    class="bg-white flex items-center justify-center w-16 h-16 mb-4 rounded-full transition duration-500 hover:bg-[#252525]  sm:mx-auto sm:w-24 sm:h-24">
+                    <svg class="w-12 h-12 text-[#B78D65]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                        width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 7h.01m3.486 1.513h.01m-6.978 0h.01M6.99 12H7m9 4h2.706a1.957 1.957 0 0 0 1.883-1.325A9 9 0 1 0 3.043 12.89 9.1 9.1 0 0 0 8.2 20.1a8.62 8.62 0 0 0 3.769.9 2.013 2.013 0 0 0 2.03-2v-.857A2.036 2.036 0 0 1 16 16Z" />
+                    </svg>
+
+                </div>
+                <h6 class="teko mb-2 font-medium text-[#252525] text-2xl leading-5">Abordagem de Design</h6>
+                <p class="poppins max-w-md mb-3 font-normal mt-6 text-sm text-[#777777] sm:mx-auto">
+                    Cheese on toast airedale the big cheese. Danish fontina cheesy grin airedale danish
+                </p>
+
+            </div>
+            <div data-aos="fade-up" data-aos-duration="1500" class="bg-[#F8F8F8] p-6 sm:text-center">
+                <div
+                    class="bg-white flex items-center justify-center w-16 h-16 mb-4 rounded-full transition duration-500 hover:bg-[#252525]  sm:mx-auto sm:w-24 sm:h-24">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"
+                        stroke-width="1.5" stroke="currentColor" class="size-6 w-12 h-12 text-[#B78D65]">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 1 0-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
+                    </svg>
+
+                </div>
+                <h6 class="teko mb-2 font-medium text-[#252525] text-2xl leading-5">Soluções Inovadoras</h6>
+                <p class="poppins max-w-md mb-3 font-normal mt-6 text-sm text-[#777777] sm:mx-auto">
+                    Satoshi Nakamoto launched lots of decentralisation when Litecoin required
+                </p>
+
+            </div>
+            <div data-aos="fade-up" data-aos-duration="2000" class="bg-[#F8F8F8] p-6 sm:text-center">
+                <div
+                    class="bg-white flex items-center justify-center w-16 h-16 mb-4 rounded-full transition duration-500 hover:bg-[#252525] sm:mx-auto sm:w-24 sm:h-24">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6 w-12 h-12 text-[#B78D65]">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M9 6.75V15m6-6v8.25m.503 3.498 4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 0 0-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0Z" />
+                    </svg>
+
+                </div>
+                <h6 class="teko mb-2 font-medium text-[#252525] text-2xl leading-5">Gestão de Projetos</h6>
+                <p class="poppins max-w-md mb-3 font-normal mt-6 text-sm text-[#777777] sm:mx-auto">
+                    Bavaria ipsum dolor sit amet Radler Schneid vui huift vui ognudelt i mechad
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SOBRE -->
+
+    <section id="sobre" class="bg-white mb-32">
+
+        <div class="gap-16 items-center py-8 px-4 mx-auto max-w-7xl lg:grid lg:grid-cols-2 lg:py-16 lg:px-6">
+            <div class="grid grid-cols-2 gap-4 mt-8">
+                <img data-aos="flip-left" data-aos-duration="1000" class="w-full h-96 rounded-lg" src="src/images/about/about-image-1.jpg" alt="office content 1">
+                <img data-aos="flip-left" data-aos-duration="1500" class="mt-4 w-full lg:mt-10 rounded-lg" src="src/images/about/about-image-2.jpg"
+                    alt="office content 2">
+            </div>
+            <div data-aos="fade-left" data-aos-duration="1000" class="sm:text-lg">
+                <p class="teko font-normal text-3xl text-[#B78D65] mb-2 mt-4">SOBRE NÓS</p>
+                <h2 class="teko mb-4 text-5xl font-extrabold tracking-tight text-[#252525]">Nós reinventamos o Design</h2>
+                <p class="mb-4 poppins text-[#777777]">Somos estrategistas, arquitetos e criadores de experiências há
+                    mais de 10 anos.
+                    Unimos visão, técnica e sensibilidade para transformar ideias em espaços que fazem sentido.</p>
+                <p class="mb-4 poppins text-[#777777]">Acreditamos que arquitetura vai além da estética — ela influencia
+                    comportamentos, emoções e a forma como vivemos. Por isso, cada projeto nasce do equilíbrio entre
+                    conceito, funcionalidade e identidade.</p>
+
+                <p class="mb-4 poppins text-[#777777]">Criamos com intenção.
+                    Projetamos com propósito.
+                    Entregamos com qualidade.</p>
+                
+                <button class="poppins bg-[#B78D65] text-white rounded p-3 mt-4 transition duration-500 hover:bg-[#CDA57E]">Ver portfólio</button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PORTFÓLIO -->
+
+    <h2 id="portfolio" data-aos="fade-zoom-in" data-aos-duration="1000" class="teko text-5xl text-[#252525] font-extrabold text-center mx-auto">Nosso Portfólio</h2>
+    <p data-aos="fade-zoom-in" data-aos-duration="1000" class="mb-4 sm:text-lg poppins text-[#777777] text-center mt-2 max-w-lg mx-auto">Uma coleção visual dos nossos trabalhos mais recentes. Cada projeto concebido com intenção, emoção e estilo.</p>
+    <div class="poppins flex flex-wrap items-center justify-center mt-12 gap-4 max-w-5xl mx-auto">
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000" src="src/images/gallery/photo-2.jpg" alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design exterior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000" src="https://images.unsplash.com/photo-1649265825072-f7dd6942baed?q=80&w=798&auto=format&fit=crop"
+                alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design interior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000" src="src/images/gallery/photo-4.jpg" alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design interior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000" src="https://images.unsplash.com/photo-1729086046027-09979ade13fd?q=80&w=862&auto=format&fit=crop"
+                alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design interior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000"src="https://images.unsplash.com/photo-1601568494843-772eb04aca5d?q=80&w=687&auto=format&fit=crop"
+                alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design interior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000" src="src/images/gallery/photo-3.jpg" alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design interior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000" src="https://images.unsplash.com/photo-1719368472026-dc26f70a9b76?q=80&w=736&auto=format&fit=crop"
+                alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design interior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="relative group rounded-lg overflow-hidden cursor-pointer">
+            <img data-aos="fade-up" data-aos-duration="1000" src="src/images/gallery/photo-1.jpg" alt="image" class="size-56 object-cover object-top" />
+            <div
+                class="absolute inset-0 flex flex-col justify-end p-4 text-white bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                <h1 class="text-xl font-medium">Design exterior</h1>
+                <a href="#" class="flex items-center gap-1 text-sm text-white/70">
+                    Ver projeto
+                    <svg width="16" height="16" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.125 1.625H11.375V4.875" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.41602 7.58333L11.3743 1.625" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path
+                            d="M9.75 7.04167V10.2917C9.75 10.579 9.63586 10.8545 9.4327 11.0577C9.22953 11.2609 8.95398 11.375 8.66667 11.375H2.70833C2.42102 11.375 2.14547 11.2609 1.9423 11.0577C1.73914 10.8545 1.625 10.579 1.625 10.2917V4.33333C1.625 4.04602 1.73914 3.77047 1.9423 3.5673C2.14547 3.36414 2.42102 3.25 2.70833 3.25H5.95833"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SERVIÇOS -->
+
+    <div id="servicos" class="bg-white mt-16 sm:py-8 lg:py-12">
+        <div class="py-16 mt-16 mx-auto max-w-screen-2xl px-4 md:px-8">
+            <!-- text - start -->
+            <div class="mb-10 md:mb-16">
+                <p data-aos="fade-up" data-aos-duration="1000" class="flex teko font-normal justify-center text-3xl text-[#B78D65] uppercase mb-2">Nossos Serviços</p>
+                <h2 data-aos="fade-up" data-aos-duration="1000" class="teko text-5xl text-[#252525] font-extrabold text-center mx-auto">Somos focados em Arquitetura Moderna <br> e Design de interiores.</h2>
+
+            </div>
+            <!-- text - end -->
+
+            <div id="servicos" class="grid gap-12 sm:grid-cols-2 xl:grid-cols-3 xl:gap-16">
+                <!-- feature - start -->
+                <div data-aos="fade-up" data-aos-duration="800" class="bg-[#F8F8F8]  p-6 flex flex-col items-center transition-all duration-500 hover:scale-105">
+                    <div
+                        class="mb-6 flex h-12 w-12 items-center justify-center rounded-full text-white md:w-14">
+                        <img src="src/images/services/arquitetura.png" alt="imagem arquitetura">
+                    </div>
+
+                    <h3 class="mb-2 text-center text-lg font-semibold md:text-xl">Arquitetura</h3>
+                    <p class="poppins text-sm font-normal mb-2 text-center text-[#777777]">Projetos arquitetônicos autorais que unem estética, funcionalidade e identidade, criando espaços atemporais e bem resolvidos.</p>
+                    
+                </div>
+                <!-- feature - end -->
+
+                <!-- feature - start -->
+                <div data-aos="fade-up" data-aos-duration="1200" class="bg-[#F8F8F8] p-6 flex flex-col items-center transition-all duration-500 hover:scale-105">
+                    <div
+                        class="mb-6 flex h-12 w-12 items-center justify-center rounded-full text-white md:w-14">
+                        <img src="src/images/services/animacao-3d.png" alt="">
+                    </div>
+
+                    <h3 class="mb-2 text-center text-lg font-semibold md:text-xl">Animação 3D</h3>
+                    <p class="poppins text-sm font-normal mb-2 text-center text-[#777777]">Visualizações realistas que antecipam cada detalhe do projeto, permitindo uma compreensão clara antes da execução.</p>
+                    
+                </div>
+                <!-- feature - end -->
+
+                <!-- feature - start -->
+                <div data-aos="fade-up" data-aos-duration="1500" class="bg-[#F8F8F8] p-6 flex flex-col items-center transition-all duration-500 hover:scale-105">
+                    <div
+                        class="mb-6 flex h-12 w-12 items-center justify-center rounded-full text-white md:w-14">
+                        <img src="src/images/services/planejamento.png" alt="imagem planejamento">
+                    </div>
+
+                    <h3 class="mb-2 text-center text-lg font-semibold md:text-xl">Planejamento Residencial</h3>
+                    <p class="poppins font-normal mb-2 text-sm text-center text-[#777777]">Estudos inteligentes de layout e setorização para garantir conforto, fluidez e melhor aproveitamento dos ambientes.</p>
+                    
+                </div>
+                <!-- feature - end -->
+
+                <!-- feature - start -->
+                <div data-aos="fade-up" data-aos-duration="800" class="bg-[#F8F8F8] p-6 flex flex-col items-center transition-all duration-500 hover:scale-105">
+                    <div
+                        class="mb-6 flex h-12 w-12 items-center justify-center rounded-full text-white md:w-14">
+                        <img src="src/images/services/design-interior.png" alt="">
+                    </div>
+
+                    <h3 class="mb-2 text-center text-lg font-semibold md:text-xl">Design de Interiores</h3>
+                    <p class="poppins text-sm font-normal mb-2 text-center text-[#777777]">Composição de materiais, cores e mobiliário para criar atmosferas sofisticadas, funcionais e personalizadas.</p>
+                    
+                </div>
+                <!-- feature - end -->
+
+                <!-- feature - start -->
+                <div data-aos="fade-up" data-aos-duration="1200" class="bg-[#F8F8F8] p-6 flex flex-col items-center transition-all duration-500 hover:scale-105">
+                    <div
+                        class="mb-6 flex h-12 w-12 items-center justify-center rounded-full text-white md:w-14">
+                        <img src="src/images/services/reforma.png" alt="">
+                    </div>
+
+                    <h3 class="mb-2 text-center text-lg font-semibold md:text-xl">Reforma</h3>
+                    <p class="poppins text-sm font-normal mb-2 text-center text-[#777777]">Requalificação de espaços existentes com soluções modernas, otimizando estrutura, estética e desempenho.</p>
+                    
+                </div>
+                <!-- feature - end -->
+
+                <!-- feature - start -->
+                <div data-aos="fade-up" data-aos-duration="1500" class="bg-[#F8F8F8] p-6 flex flex-col items-center transition-all duration-500 hover:scale-105">
+                    <div
+                        class="mb-6 flex h-12 w-12 items-center justify-center rounded-full text-white md:w-14">
+                        <img src="src/images/services/construcao.png" alt="">
+                    </div>
+
+                    <h3 class="mb-2 text-center text-lg font-semibold md:text-xl">Construção</h3>
+                    <p class="poppins text-sm font-normal mb-2 text-center text-[#777777]">Acompanhamento técnico e gestão de obra para assegurar qualidade, precisão e fidelidade ao projeto.</p>
+                    
+                </div>
+                <!-- feature - end -->
+            </div>
+        </div>
+    </div>
+
+    <!-- EQUIPE -->
+
+    <div id="equipe" class="bg-white py-6 sm:py-8 lg:py-12">
+        <div class="mx-auto max-w-7xl px-4 md:px-8">
+            <!-- text - start -->
+            <div data-aos="fade-up" data-aos-duration="1000" class="mb-10 md:mb-16">
+                <h2 class="teko text-5xl text-[#252525] font-extrabold text-center mx-auto">Conheça nosso time.</h2>
+                <p class="mb-4 sm:text-lg poppins text-[#777777] text-center mt-2 max-w-lg mx-auto">Profissionais apaixonados por arquitetura, unidos pela busca por soluções inteligentes, estéticas e funcionais. Cada projeto é desenvolvido com atenção aos detalhes, compromisso e visão contemporânea.</p>
+            </div>
+            <!-- text - end -->
+
+            <div class="poppins grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-3 lg:gap-x-8 lg:gap-y-12">
+                <!-- person - start -->
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <div class="mb-2 h-48 overflow-hidden rounded-lg bg-gray-100 shadow-lg sm:mb-4 sm:h-60 md:h-80">
+                        <img src="src/images/time/feng-miroshi.jpg"
+                            loading="lazy" alt="Foto de Pexels"
+                            class="h-full w-full object-cover object-center" />
+                    </div>
+
+                    <div>
+                        <div class="font-bold text-[#B78D65] md:text-lg">Feng Miroshi</div>
+                        <p class="mb-3 text-sm text-[#777777] md:mb-4 md:text-base">Fundadora / CEO</p>
+
+                        <!-- social - start -->
+                        <div class="flex">
+                            <div class="flex gap-4">
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                    </svg>
+                                </a>
+
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- social - end -->
+                    </div>
+                </div>
+                <!-- person - end -->
+
+                <!-- person - start -->
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <div class="mb-2 h-48 overflow-hidden rounded-lg bg-gray-100 shadow-lg sm:mb-4 sm:h-60 md:h-80">
+                        <img src="src/images/time/sarah-mendonca.jpg"
+                            loading="lazy" alt="Photo by christian ferrer"
+                            class="h-full w-full object-cover object-center" />
+                    </div>
+
+                    <div>
+                        <div class="font-bold text-[#B78D65] md:text-lg">Sarah Mendonça</div>
+                        <p class="mb-3 text-sm text-[#777777] md:mb-4 md:text-base">Diretora Executiva</p>
+
+                        <!-- social - start -->
+                        <div class="flex">
+                            <div class="flex gap-4">
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                    </svg>
+                                </a>
+
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- social - end -->
+                    </div>
+                </div>
+                <!-- person - end -->
+
+                <!-- person - start -->
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <div class="mb-2 h-48 overflow-hidden rounded-lg bg-gray-100 shadow-lg sm:mb-4 sm:h-60 md:h-80">
+                        <img src="src/images/time/fernando-melo.jpg"
+                            loading="lazy" alt="Foto de Pexels"
+                            class="h-full w-full object-cover object-center" />
+                    </div>
+
+                    <div>
+                        <div class="font-bold text-[#B78D65] md:text-lg">Fernando Melo</div>
+                        <p class="mb-3 text-sm text-[#777777] md:mb-4 md:text-base">Arquiteto de Projetos</p>
+
+                        <!-- social - start -->
+                        <div class="flex">
+                            <div class="flex gap-4">
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                    </svg>
+                                </a>
+
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- social - end -->
+                    </div>
+                </div>
+                <!-- person - end -->
+
+                <!-- person - start -->
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <div class="mb-2 h-48 overflow-hidden rounded-lg bg-gray-100 shadow-lg sm:mb-4 sm:h-60 md:h-80">
+                        <img src="src/images/time/william-jose.jpg"
+                            loading="lazy" alt="Foto de Pexels"
+                            class="h-full w-full object-cover object-center" />
+                    </div>
+
+                    <div>
+                        <div class="font-bold text-[#B78D65] md:text-lg">William José</div>
+                        <p class="mb-3 text-sm text-[#777777] md:mb-4 md:text-base">Diretor Criativo</p>
+
+                        <!-- social - start -->
+                        <div class="flex">
+                            <div class="flex gap-4">
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                    </svg>
+                                </a>
+
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- social - end -->
+                    </div>
+                </div>
+                <!-- person - end -->
+
+                <!-- person - start -->
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <div class="mb-2 h-48 overflow-hidden rounded-lg bg-gray-100 shadow-lg sm:mb-4 sm:h-60 md:h-80">
+                        <img src="src/images/time/davi-albuquerque.jpg"
+                            loading="lazy" alt="Photo by Elizeu Dias"
+                            class="h-full w-full object-cover object-center" />
+                    </div>
+
+                    <div>
+                        <div class="font-bold text-[#B78D65] md:text-lg">Davi Albuquerque</div>
+                        <p class="mb-3 text-sm text-[#777777] md:mb-4 md:text-base">Gestor de Projetos</p>
+
+                        <!-- social - start -->
+                        <div class="flex">
+                            <div class="flex gap-4">
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                    </svg>
+                                </a>
+
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- social - end -->
+                    </div>
+                </div>
+                <!-- person - end -->
+
+                <!-- person - start -->
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <div class="mb-2 h-48 overflow-hidden rounded-lg bg-gray-100 shadow-lg sm:mb-4 sm:h-60 md:h-80">
+                        <img src="src/images/time/gisele-perez.jpg"
+                            loading="lazy" alt="Photo by Matheus Ferrero"
+                            class="h-full w-full object-cover object-center" />
+                    </div>
+
+                    <div>
+                        <div class="font-bold text-[#B78D65] md:text-lg">Giselli Pérez</div>
+                        <p class="mb-3 text-sm text-[#777777] md:mb-4 md:text-base">Designer de Interiores Sênior</p>
+
+                        <!-- social - start -->
+                        <div class="flex">
+                            <div class="flex gap-4">
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                    </svg>
+                                </a>
+
+                                <a href="#" target="_blank"
+                                    class="text-gray-400 transition duration-500 hover:text-[#B78D65]">
+                                    <svg class="h-5 w-5" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- social - end -->
+                    </div>
+                </div>
+                <!-- person - end -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTATO -->
+
+    <div id="contato" class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+            <div data-aos="fade-right" data-aos-duration="1000" class="md:py-4">
+                <h2 class="teko text-3xl font-bold text-[#252525]">Entre em contato</h2>
+
+                <p class="poppins mt-4 text-[#777777]">
+                Estamos prontos para transformar sua ideia em um projeto único e atemporal. Fale conosco e dê o primeiro passo para criar um espaço que realmente represente você.
+                </p>
+
+                <dl class="mt-6 space-y-3">
+                    <div>
+                        <dt class="sr-only">Telefone</dt>
+
+                        <dd class="grid grid-cols-[24px_1fr] items-center gap-2 text-[#777777]">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-5" style="--darkreader-inline-stroke: currentColor;"
+                                data-darkreader-inline-stroke="">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3">
+                                </path>
+                            </svg>
+
+                            <span class="font-medium">+55 (11) 98765-4321</span>
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt class="sr-only">Email</dt>
+
+                        <dd class="grid grid-cols-[24px_1fr] items-center gap-2 text-[#777777]">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-5" style="--darkreader-inline-stroke: currentColor;"
+                                data-darkreader-inline-stroke="">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75">
+                                </path>
+                            </svg>
+
+                            <span class="font-normal">contato@seuestudio.com.br</span>
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt class="sr-only">Endereço</dt>
+
+                        <dd class="grid grid-cols-[24px_1fr] items-center gap-2 text-[#777777]">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-5" style="--darkreader-inline-stroke: currentColor;"
+                                data-darkreader-inline-stroke="">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25">
+                                </path>
+                            </svg>
+
+                            <span class="font-medium">Av. Paulista, 1000 – Bela Vista São Paulo – SP, Brasil</span>
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+
+            <form data-aos="fade-left" data-aos-duration="1000" action="#" class="space-y-4 rounded-lg border border-[#777777] bg-white p-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-900" for="name">Nome</label>
+
+                    <input class="mt-1 w-full rounded-lg border border-[#777777] p-2"
+                        id="name" type="text" placeholder="Seu nome">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-900" for="email">Email</label>
+
+                    <input class="mt-1 w-full rounded-lg border border-[#777777] p-2"
+                        id="email" type="email" placeholder="Seu email">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-900" for="message">Mensagem</label>
+
+                    <textarea
+                        class="mt-1 w-full resize-none rounded-lg border border-[#777777] p-2"
+                        id="message" rows="4" placeholder="Sua mensagem"></textarea>
+                </div>
+
+                <button
+                    class="poppins block w-full rounded-lg font-normal bg-[#B78D65] text-white p-3 mt-4 transition duration-500 hover:bg-[#CDA57E]"
+                    type="submit">
+                    Enviar mensagem
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer data-aos="fade-zoom-in" data-aos-duration="1500" class='bg-[#252525] poppins py-12 px-4 sm:px-6 lg:px-8'>
+        <div class='w-full max-w-7xl mx-auto'>
+
+            <div class="flex flex-wrap justify-between gap-y-12 lg:gap-x-8">
+
+                <div
+                    class="w-full md:w-[45%] lg:w-[35%] flex flex-col items-center md:items-start text-center md:text-left">
+                    <a class="flex items-center" href="#">
+                        <img class="h-12" src="src/images/icon/logo-lumora.png" alt="">
+                        <h2 class="teko text-4xl font-bold text-white">Lumora</h2>
+                    </a>
+                    <div class='w-full max-w-52 h-px mt-8 bg-linear-to-r from-black via-white/25 to-black'></div>
+                    <p class='text-sm text-white/60 mt-6 max-w-sm leading-relaxed'>
+                        Lumora é um estúdio de arquitetura contemporânea dedicado a criar espaços atemporais, funcionais e cheios de significado. Projetamos com intenção, equilibrando estética, técnica e sensibilidade em cada detalhe.
+                    </p>
+                </div>
+
+                <div
+                    class="w-full md:w-[45%] lg:w-[15%] flex flex-col items-center md:items-start text-center md:text-left">
+                    <h3 class='text-sm text-white font-medium'>Links importantes </h3>
+                    <div class="flex flex-col gap-2 mt-6">
+                        <a href="#inicio" class='text-sm text-white/60 hover:text-white transition-colors'>Início</a>
+                        <a href="#sobre" class='text-sm text-white/60 hover:text-white transition-colors'>Sobre</a>
+                        <a href="#portfolio" class='text-sm text-white/60 hover:text-white transition-colors'>Portfólio</a>
+                        <a href="#servicos" class='text-sm text-white/60 hover:text-white transition-colors'>Serviços</a>
+                        <a href="#equipe" class='text-sm text-white/60 hover:text-white transition-colors'>Equipe</a>
+                        <a href="#contato" class='text-sm text-white/60 hover:text-white transition-colors'>Contato</a>
+                    </div>
+                </div>
+
+                <div
+                    class="w-full md:w-[45%] lg:w-[15%] flex flex-col items-center md:items-start text-center md:text-left">
+                    <h3 class='text-sm text-white font-medium'>Redes sociais</h3>
+                    <div class="flex flex-col gap-2 mt-6">
+                        <a href="#" class='text-sm text-white/60 hover:text-white transition-colors'>Twitter</a>
+                        <a href="#" class='text-sm text-white/60 hover:text-white transition-colors'>Instagram</a>
+                        <a href="#" class='text-sm text-white/60 hover:text-white transition-colors'>Youtube</a>
+                        <a href="#" class='text-sm text-white/60 hover:text-white transition-colors'>Linkedin</a>
+                    </div>
+                </div>
+
+                <div
+                    class="w-full md:w-[45%] lg:w-[25%] flex flex-col items-center md:items-start text-center md:text-left">
+                    <h3 class='text-sm text-white font-medium'>Inscreva-se em nosso Newsletter</h3>
+                    <div
+                        class="flex items-center border gap-2 border-white/20 h-13 max-w-80 w-full rounded-full overflow-hidden mt-4">
+                        <input type="email" placeholder="Insira seu email.."
+                            class="w-full h-full pl-6 outline-none text-sm bg-transparent text-white placeholder-white/60 placeholder:text-xs"
+                            required />
+                        <button type="submit"
+                            class="bg-linear-to-b from-[#5623D8] to-[#7B53E2] active:scale-95 transition w-56 h-10 rounded-full text-sm text-white cursor-pointer mr-1.5">Inscrever-se</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class='w-full h-px mt-16 mb-4 bg-linear-to-r from-black via-white/25 to-black'></div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class='text-xs text-white/60'>© 2026 Lumora - Desenvolvido por <a target="_blank" class="underline" href="https://wa.me/5511999999999?text=Olá Tássio, vi seu portfólio e gostaria de conversar sobre o desenvolvimento de um site.">Tássio Fernandes</a></p>
+                <div class="flex items-center gap-6">
+                    <a href='#' class='text-xs text-white/60 hover:text-white transition-colors'>Termos & Condições</a>
+                    <div class='w-px h-4 bg-white/20'></div>
+                    <a href='#' class='text-xs text-white/60 hover:text-white transition-colors'>Política de privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+<script src="src/JS/script.js"></script>
+
+</html>
